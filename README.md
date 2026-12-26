@@ -178,8 +178,3 @@ Open **http://localhost:8080**. To create an admin, register a user and set its 
 - [ ] Automated tests and CI
 - [ ] Docker and cloud deployment
 
-
-
-## 👨‍💻 Maintainer
-
-**Bhavesh Rawat** · [GitHub](https://github.com/BhaveshRawat)
