@@ -177,9 +177,7 @@ Open **http://localhost:8080**. To create an admin, register a user and set its 
 - [ ] Automated tests and CI
 - [ ] Docker and cloud deployment
 
-## 🙏 Credits
 
-Project scaffold credited to **Techinfoyt** (see `package.json`).
 
 ## 👨‍💻 Maintainer
 
