@@ -11,7 +11,6 @@
 ![JWT](https://img.shields.io/badge/Auth-JWT-000000?logo=jsonwebtokens)
 ![Braintree](https://img.shields.io/badge/Payments-Braintree_Sandbox-0070BA)
 
-![Home page](docs/screenshots/home.png)
 
 </div>
 
@@ -30,9 +29,21 @@
 
 <sub>Captured from the production build with demo data.</sub>
 
+
 ## 🏗️ Architecture
 
-![Architecture](docs/architecture.png)
+```mermaid
+flowchart TD
+    A[Customer / Admin] --> B[React Frontend]
+    B --> C[Express REST API]
+    C --> D[JWT Authentication]
+    C --> E[Node.js Controllers]
+    E --> F[(MongoDB Database)]
+    E --> G[Braintree Payment Gateway]
+    F --> E
+    E --> C
+    C --> B
+```
 
 ## 🔄 Key workflows
 
