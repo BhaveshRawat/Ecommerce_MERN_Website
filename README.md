@@ -28,16 +28,6 @@
 | Profile and order history | |
 | Password reset with a security question | |
 
-## 📸 Screenshots
-
-| Catalogue and filters | Product details |
-|---|---|
-| ![Catalogue](docs/screenshots/catalogue.png) | ![Product](docs/screenshots/product.png) |
-| **Cart** | **Admin: categories** |
-| ![Cart](docs/screenshots/cart.png) | ![Admin](docs/screenshots/admin.png) |
-| **Login** | **Register** |
-| ![Login](docs/screenshots/login.png) | ![Register](docs/screenshots/register.png) |
-
 <sub>Captured from the production build with demo data.</sub>
 
 ## 🏗️ Architecture
